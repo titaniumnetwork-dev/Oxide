@@ -27,6 +27,16 @@ const socials = [
 		icon: FaYoutube,
 	},
 	{
+		name: "TikTok",
+		url: "https://www.tiktok.com/@titaniumnetwork.org",
+		icon: FaTiktok,
+  },
+  {
+		name: "Instagram",
+		url: "https://www.instagram.com/titaniumnetworkdotorg",
+		icon: FaInstagram,
+	},
+	{
 		name: "X",
 		url: "https://x.com/TitaniumNetDev",
 		icon: FaXTwitter,
@@ -35,16 +45,6 @@ const socials = [
 		name: "Bluesky",
 		url: "https://bsky.app/profile/titaniumnetwork.org",
 		icon: SiBluesky,
-	},
-	{
-		name: "Instagram",
-		url: "https://www.instagram.com/titaniumnetworkdotorg",
-		icon: FaInstagram,
-	},
-	{
-		name: "TikTok",
-		url: "https://www.tiktok.com/@titaniumnetwork.org",
-		icon: FaTiktok,
 	},
 	{
 		name: "Reddit",
