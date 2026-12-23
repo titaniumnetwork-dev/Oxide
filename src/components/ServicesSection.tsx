@@ -25,6 +25,26 @@ const serviceGroups = [
 				source: "https://github.com/Fracital/Fracital",
       },			
 		],
+  },
+  {
+		title: "Unblocked Games",
+		services: [
+			{
+				name: "Obsidian ⭐️",
+				href: "https://playobsidian.com/",
+				source: "https://github.com/titaniumnetwork-dev/Obsidian",
+			},
+			{
+				name: "Truffled",
+				href: "https://truffled.lol",
+				source: "https://github.com/goodmeals/truffled",
+			},
+			{
+				name: "Kazwire",
+				href: "https://kazwire.com",
+				source: "https://github.com/zachmb/newkazwire",
+			},
+		],
 	},
 	{
 		title: "WebOS",
@@ -38,26 +58,6 @@ const serviceGroups = [
 				name: "Terbium",
 				href: "https://terbiumon.top",
 				source: "https://github.com/TerbiumOS/web-v2",
-			},
-		],
-	},
-	{
-		title: "Unblocked Games",
-		services: [
-			{
-				name: "Obsidian ⭐️",
-				href: "https://playobsidian.com/",
-				source: "https://github.com/titaniumnetwork-dev/Obsidian",
-			},
-			{
-				name: "Truffled ⭐️",
-				href: "https://truffled.lol",
-				source: "https://github.com/goodmeals/truffled",
-			},
-			{
-				name: "Kazwire",
-				href: "https://kazwire.com",
-				source: "https://github.com/zachmb/newkazwire",
 			},
 		],
 	},
