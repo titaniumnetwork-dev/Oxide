@@ -7,18 +7,23 @@ const serviceGroups = [
 			{
 				name: "InvisiProxy LTS ⭐️",
 				href: "https://invisiproxy.com",
-				source: "https://github.com/QuiteAFancyEmerald/InvisiProxy/",
+				source: "https://github.com/InvisiProxy/InvisiProxyLTS",
 			},
 			{
 				name: "DayDreamX",
 				href: "https://daydreamx.pro",
-				source: "https://gitlab.com/nightnetwork/daydreamx",
+				source: "https://gitlab.com/NightNetwork/DayDreamX",
+      },
+     	{
+				name: "Space",
+				href: "https://gointospace.app",
+				source: "https://gitlab.com/nightnetwork/Space",
 			},
-			{
-				name: "Nebula",
-				href: "https://nebulaservices.org",
-				source: "https://github.com/NebulaServices/Nebula",
-			},
+      {
+				name: "Fracital",
+				href: "https://fracit.al",
+				source: "https://github.com/Fracital/Fracital",
+      },			
 		],
 	},
 	{
@@ -48,11 +53,6 @@ const serviceGroups = [
 				name: "Truffled ⭐️",
 				href: "https://truffled.lol",
 				source: "https://github.com/goodmeals/truffled",
-			},
-			{
-				name: "Space",
-				href: "https://gointospace.app",
-				source: "https://gitlab.com/nightnetwork/Space",
 			},
 			{
 				name: "Kazwire",
