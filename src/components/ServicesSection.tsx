@@ -17,7 +17,7 @@ const serviceGroups = [
      	{
 				name: "Space",
 				href: "https://gointospace.app",
-				source: "https://gitlab.com/nightnetwork/Space",
+				source: "https://gitlab.com/NightNetwork/Space",
 			},
       {
 				name: "Fracital",
